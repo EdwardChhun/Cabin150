@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cabin 150</title>
+<link rel="icon" href="data:,"><link rel="stylesheet" href="editor.css"><link rel="stylesheet" href="style.css">
+<header>
+<div class="group"><strong><svg width="27" height="27" viewBox="0 0 28 28" fill="#ffbf54"><path d="M1 12 27 2 17 27l-4-10 9-10-11 8z"/><path d="m9 18 3 1-3 5z"/></svg>Cabin <em>150</em></strong>
+<b class="sep"></b><button id="list" data-icon="list">Problems</button><button id="prev" title="Previous problem" data-icon="prev"></button><button id="next" title="Next problem" data-icon="next"></button></div>
+<div class="group actions"><button id="run" title="Command + Enter" data-icon="run">Run</button><button id="submit" title="Command + Shift + Enter" data-icon="send">Submit</button></div>
+<div class="group right"><button id="progress" title="Browse problems"></button><b class="sep"></b><button id="settings" title="Preferences & backup" data-icon="settings"></button></div>
+</header>
+<main>
+<section id="left"><nav><button data-page="desc" data-icon="doc">Description</button><button data-page="notes" data-icon="notes">Notes</button><button data-page="history" data-icon="history">Submissions</button></nav>
+<article id="desc"></article><article id="notes" hidden><h2>My notes</h2><small>Saved locally for this problem</small><textarea id="memo" placeholder="Approach, edge cases, time and space complexity…"></textarea></article>
+<article id="history" hidden></article></section>
+<div class="handle" id="vertical"></div>
+<div id="workspace">
+<section id="code"><nav><span class="file" id="filename"></span><span class="fill"></span><button id="undo" title="Reset starter code" data-icon="reset"></button><button id="wide" title="Toggle focus mode" data-icon="wide"></button></nav>
+<div id="editor"></div><footer><span id="save">Saved locally</span><span class="fill"></span><span id="cursor"></span><span>Spaces: 4</span><span>Python 3</span></footer></section>
+<div class="handle" id="horizontal"></div>
+<section id="console"><nav><button data-pane="tests" data-icon="test">Testcase</button><button data-pane="results" data-icon="terminal">Test Result</button><span class="fill"></span><button id="collapse" title="Toggle test panel" data-icon="down"></button></nav>
+<div id="tests"></div><div id="results" hidden>Run your code to see results.</div></section>
+</div></main>
+<dialog id="drawer"><div class="row"><h2>Problem list</h2><span class="fill"></span><button data-close data-icon="close"></button></div>
+<div class="row"><input id="search" placeholder="Search by name, topic or number"><select id="level"><option>All levels</option><option>Easy + Medium</option><option>Easy</option><option>Medium</option><option>Hard</option></select></div>
+<div id="filters"></div><div id="catalog"></div></dialog>
+<dialog id="prefs"><div class="row"><h2>Workspace</h2><span class="fill"></span><button data-close data-icon="close"></button></div>
+<p>Editor font size <input type="number" min="11" max="26" id="size"></p>
+<p>Code, progress, notes and your last 10 submissions per problem are saved in this browser on this Mac. Keep a backup before clearing browser data.</p>
+<button id="export">Export backup</button> <button id="import">Restore backup</button><input hidden type="file" id="upload" accept=".json">
+<p>⌘ Enter runs cases · ⌘ Shift Enter submits<br>⌘ / toggles comments · Tab indents</p>
+<small>Local Python runs with your account permissions. Only execute trusted code. No internet required.</small></dialog>
+<script type="module" src="app.js"></script></html>
